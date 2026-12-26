@@ -6,8 +6,8 @@ Experimental. Intentions are good; thought process is questionable. Sorry for th
 
 This repository is the plain-text pack for the studies rewritten on 26 December 2026:
 
-- [STP-KAS/kaspa-odoo](https://github.com/STP-KAS/kaspa-odoo) — the Odoo platform (the company, the partners, the community association, the customer) read next to public rails
-- [STP-KAS/pow-rail](https://github.com/STP-KAS/pow-rail) — the same rails next to public SpaceX and Tesla engineering, plus Keyence
+- [STP-KAS/pow-rail](https://github.com/STP-KAS/pow-rail) — the rails next to public SpaceX and Tesla engineering, plus Keyence and the Odoo page `branches/17-odoo.md`
+- [STP-KAS/kaspa-odoo](https://github.com/STP-KAS/kaspa-odoo) — a pointer at that Odoo page
 - [STP-KAS/odoo](https://github.com/STP-KAS/odoo) — a fork of community `20.0`, kept as source. The study is not in the Python.
 
 It is not a product. Nothing is for sale. The solution on the page is a hash, a payment both sides already want, or a timestamp beside a book the company already keeps. The coin is not the offer. Kaspa core did not ask for this. It does not claim that Odoo SA, the Odoo Community Association, SpaceX, Tesla, Keyence, or the companies around them use Kaspa.
@@ -30,12 +30,12 @@ The page sells a solution: a hash, a payment both sides want, or a timestamp bes
 Company: Independent reading, not those companies
 Branch: Odoo SA, its partners, and the Odoo Community Association; SpaceX, Tesla, and the companies around them; Keyence
 What they do: Invoices, lots, and journals sit in Odoo. Sensors and measurements sit at Keyence. Launch, energy, and vehicles sit at SpaceX and Tesla. The question is whether a public proof-of-work clock can sit beside that work as a seal.
-What they know about Kaspa: GHOSTDAG is live at about 10 blocks a second. Covenants are live. rusty-kaspa v2.3.0 is the node release (16 December 2026). SilverScript v1.0.3 is the compiler tag (19 December 2026) and it removes ZK support. DAGKnight is proposed. PQAI is proposed and Testnet 14 is the rehearsal, not mainnet. Kaspa Dollar is a draft. Its homepage says the people who use the network funded it. The unit is not in v2.3.0. A decentralized stable portfolio with no freeze key is a question in pow-rail, not a coin. Odoo 20.0 has no Kaspa payment module.
+What they know about Kaspa: GHOSTDAG is live at about 10 blocks a second. Covenants are live. rusty-kaspa v2.3.0 is the node release (16 December 2026). SilverScript v1.0.3 is the compiler tag (19 December 2026) and it removes ZK support. The escrow bytes in the 26 December Testnet 14 log were compiled with v1.0.0. DAGKnight is proposed. PQAI is proposed and Testnet 14 is the rehearsal, not mainnet. On 26 December a hardened escrow was run on a node that reported 2.3.0-tn14.1: sponsored release confirmed, drain shape rejected after the script ran, honest batch confirmed. The signatures were Schnorr. The log is pow-rail docs/tn14-hardened-escrow-2026-12-26.md. Kaspa Dollar is a draft. Its homepage says the people who use the network funded it. The unit is not in v2.3.0. A decentralized stable portfolio with no freeze key is a question in pow-rail, not a coin. Odoo 20.0 has no Kaspa payment module. The Odoo study is pow-rail branches/17-odoo.md.
 What they want: The study GitHubs, the standing rules from tn-master, a prompt for Grok Bot, and a plain-text pack with Discord if we need a human.
 
 Matched hills:
-- PoW rails · SpaceX / Tesla / Keyence [Study] A reading of public proof of work beside public engineering. It does not claim those companies use Kaspa. Keyence is branches/16-keyence.md.
-- Odoo platform [Study] Company, partners, OCA, and the customer. No Kaspa module in community 20.0. A reading, not a product.
+- PoW rails · SpaceX / Tesla / Odoo / Keyence [Study] A reading of public proof of work beside public engineering. It does not claim those companies use Kaspa. Keyence is branches/16-keyence.md. Odoo is branches/17-odoo.md.
+- Odoo platform [Study] Company, partners, OCA, and the customer. The page is pow-rail branches/17-odoo.md. kaspa-odoo points there. No Kaspa module in community 20.0. A reading, not a product.
 - GHOSTDAG / kaspanet [Live] The live consensus. Not DAGKnight.
 - Covenants, SilverScript, KCC-20 [Live layout] Toccata is on mainnet. Final KCC headers are a layout, not a dollar. Argent has no release tag. The playground DEX is example code.
 - Shorless [Announced] Hash-based wallet, 7 December 2026. Not an elliptic-curve import. Never a seed on this site.
@@ -43,7 +43,7 @@ Matched hills:
 - Portfolio [Question] More than one such unit, still with no issuer freeze. Not built. The fiat door is a larger cost than the chain fee.
 - Classroom rails (1984) [Classroom] Testnet only. A classroom invoice is not Kaspa Dollar and not the portfolio.
 - kaspad / rusty-kaspa [Live] v2.3.0. The node is the confirmation. An indexer is not.
-- Testnet tools [Path] Testnet 14 is the post-quantum rehearsal. Testnet 10 is where the December escrow logs were counted. Simulate before mainnet. Never a seed.
+- Testnet tools [Path] Testnet 14 is the post-quantum rehearsal. The 26 December escrow log is on that network and is not a post-quantum signature. Testnet 10 keeps its own masses. Never a seed.
 
 Links:
 - STP-KAS/pow-rail  https://github.com/STP-KAS/pow-rail
