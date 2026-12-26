@@ -16,7 +16,7 @@ Play matched: PoW rails, Odoo, Keyence, GHOSTDAG, the dollar draft, the portfoli
 
 If you need a human, go to [Kaspa Discord](https://discord.gg/kaspa). Join, then browse the room. Site help: [sixpack.wtf/help.html](https://sixpack.wtf/help.html). Never a seed. Do not ask for a price.
 
-The same pack as a single file: [PACK.txt](PACK.txt). Review prompt: [COPILOT.md](COPILOT.md).
+The same pack as a single file: [PACK.txt](PACK.txt). Review prompt for Grok Bot: [GROKBOT.md](GROKBOT.md).
 
 ## Pack
 
@@ -29,7 +29,7 @@ Company: Independent reading, not those companies
 Branch: Odoo SA, its partners, and the Odoo Community Association; SpaceX, Tesla, and the companies around them; Keyence
 What they do: Invoices, lots, and journals sit in Odoo. Sensors and measurements sit at Keyence. Launch, energy, and vehicles sit at SpaceX and Tesla. The question is whether a public proof-of-work clock can sit beside that work as a seal.
 What they know about Kaspa: GHOSTDAG is live at about 10 blocks a second. Covenants are live. rusty-kaspa v2.3.0 is the node release (16 December 2026). SilverScript v1.0.3 is the compiler tag (19 December 2026) and it removes ZK support. DAGKnight is proposed. PQAI is proposed and Testnet 14 is the rehearsal, not mainnet. Kaspa Dollar is a draft. Its homepage says the people who use the network funded it. The unit is not in v2.3.0. A decentralized stable portfolio with no freeze key is a question in pow-rail, not a coin. Odoo 20.0 has no Kaspa payment module.
-What they want: The study GitHubs, the standing rules from tn-master, a prompt for Copilot, and a plain-text pack with Discord if we need a human.
+What they want: The study GitHubs, the standing rules from tn-master, a prompt for Grok Bot, and a plain-text pack with Discord if we need a human.
 
 Matched hills:
 - PoW rails · SpaceX / Tesla / Keyence [Study] A reading of public proof of work beside public engineering. It does not claim those companies use Kaspa. Keyence is branches/16-keyence.md.
