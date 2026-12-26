@@ -1,5 +1,7 @@
 # Play pass: Odoo, Keyence, and the rails
 
+> **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
+
 Experimental. Intentions are good; thought process is questionable. Sorry for the time.
 
 This repository is the plain-text pack for the studies rewritten on 26 December 2026:
