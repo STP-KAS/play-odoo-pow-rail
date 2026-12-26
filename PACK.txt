@@ -1,44 +1,47 @@
 PLAY PACK
 Not a product. Not Kaspa core. Nothing for sale. Never a seed.
+The page sells a solution: a hash, a payment both sides want, or a timestamp beside a book that already exists.
 
 Company: Independent reading, not those companies
-Branch: Odoo community ERP; SpaceX, Tesla, and the companies around them
-What they do: Invoices, lots, and journals sit in Odoo. The question is whether a public proof-of-work clock can sit next to those factories as a seal, not as a product those firms already run.
-What they know about Kaspa: GHOSTDAG is live. DAGKnight is proposed. Odoo 19.0 has no Kaspa payment module. The PoW rails repo is a reading, not a trial at those companies.
-What they want: A Testnet-10 path, the two study GitHubs, a prompt for our own model, and a plain-text pack with Discord if we need a human.
+Branch: Odoo SA, its partners, and the Odoo Community Association; SpaceX, Tesla, and the companies around them; Keyence
+What they do: Invoices, lots, and journals sit in Odoo. Sensors and measurements sit at Keyence. Launch, energy, and vehicles sit at SpaceX and Tesla. The question is whether a public proof-of-work clock can sit beside that work as a seal.
+What they know about Kaspa: GHOSTDAG is live at about 10 blocks a second. Covenants are live. rusty-kaspa v2.3.0 is the node release (16 December 2026). SilverScript v1.0.3 is the compiler tag (19 December 2026) and it removes ZK support. DAGKnight is proposed. PQAI is proposed and Testnet 14 is the rehearsal, not mainnet. Kaspa Dollar is a draft. Its homepage says the people who use the network funded it. The unit is not in v2.3.0. A decentralized stable portfolio with no freeze key is a question in pow-rail, not a coin. Odoo 20.0 has no Kaspa payment module.
+What they want: The study GitHubs, the standing rules from tn-master, a prompt for Copilot, and a plain-text pack with Discord if we need a human.
 
 Matched hills:
-- PoW rails · SpaceX / Tesla reading [Study] A reading of programmable proof of work next to public SpaceX and Tesla engineering. It does not claim those companies use Kaspa.
-- Odoo ERP study [Study] A sourced gap study of Kaspa next to Odoo community 19.0. No Kaspa module in that tree. A reading, not a product.
-- GHOSTDAG / kaspanet [Live] Programmable high-frequency proof of work. This is the live consensus, not DAGKnight.
-- Classroom rails (1984) [Classroom] Four ways to pay on a Testnet-10 square. tKAS the coin, two KCC-20 tags, one private note. A test, not a product.
-- kaspad / rusty-kaspa [Live] The node is the base. Run it, sync it, talk to it. Everything else sits on this.
-- Testnet tools [Live path] Go to Testnet 10. Run a node. Mine your own tKAS. Read the GitHub manuals. Simulate before mainnet. Never a seed on this site.
+- PoW rails · SpaceX / Tesla / Keyence [Study] A reading of public proof of work beside public engineering. It does not claim those companies use Kaspa. Keyence is branches/16-keyence.md.
+- Odoo platform [Study] Company, partners, OCA, and the customer. No Kaspa module in community 20.0. A reading, not a product.
+- GHOSTDAG / kaspanet [Live] The live consensus. Not DAGKnight.
+- Covenants, SilverScript, KCC-20 [Live layout] Toccata is on mainnet. Final KCC headers are a layout, not a dollar. Argent has no release tag. The playground DEX is example code.
+- Shorless [Announced] Hash-based wallet, 7 December 2026. Not an elliptic-curve import. Never a seed on this site.
+- Kaspa Dollar [Draft] Reported funded by its contributors. Not a coin in the node. No freeze key in the design. Not this desk's fund.
+- Portfolio [Question] More than one such unit, still with no issuer freeze. Not built. The fiat door is a larger cost than the chain fee.
+- Classroom rails (1984) [Classroom] Testnet only. A classroom invoice is not Kaspa Dollar and not the portfolio.
+- kaspad / rusty-kaspa [Live] v2.3.0. The node is the confirmation. An indexer is not.
+- Testnet tools [Path] Testnet 14 is the post-quantum rehearsal. Testnet 10 is where the December escrow logs were counted. Simulate before mainnet. Never a seed.
 
 Links:
 - STP-KAS/pow-rail  https://github.com/STP-KAS/pow-rail
 - STP-KAS/kaspa-odoo  https://github.com/STP-KAS/kaspa-odoo
+- STP-KAS/odoo  https://github.com/STP-KAS/odoo
+- STP-KAS/tn-master  https://github.com/STP-KAS/tn-master
+- STP-KAS/kaspa-master-file  https://github.com/STP-KAS/kaspa-master-file
 - kaspa.org  https://kaspa.org
-- kaspaexplained.com  https://kaspaexplained.com/
-- kaspanet  https://github.com/kaspanet
-- Rails  https://sixpack.wtf/rails-why.html
-- 1984 square  https://sixpack.wtf/1984.html
-- tn-master  https://github.com/STP-KAS/tn-master
 - kaspanet/rusty-kaspa  https://github.com/kaspanet/rusty-kaspa
-- docs.kaspa.org  https://docs.kaspa.org/
-- Faucet / mine prompt  https://sixpack.wtf/faucet.html
-- Play  https://sixpack.wtf/play.html
-- Worked Play example  https://github.com/STP-KAS/play-odoo-pow-rail
+- kaspanet/silverscript  https://github.com/kaspanet/silverscript
+- Odoo  https://www.odoo.com/page/about-us
+- OCA  https://www.odoo-community.org/
+- Keyence  https://www.keyence.co.jp/company/
+- Rails  https://sixpack.wtf/rails-why.html
 - Kaspa Discord  https://discord.gg/kaspa
-- Help on this site  https://sixpack.wtf/help.html
+- Help  https://sixpack.wtf/help.html
 
 If you need a human, go to Kaspa Discord.
 Join: https://discord.gg/kaspa
 Then browse the room (wallets, development, covenants, research, mining, merchants).
-Site help: https://sixpack.wtf/help.html
 Do not paste a seed. Do not ask for a price.
 
-Test on Testnet 10. Run a node. Simulate. This desk does not back Kaspa Dollar.
-The Odoo and PoW rails pages are studies. They do not claim Odoo SA, SpaceX, or Tesla use Kaspa.
+Test on a testnet. Run a node. Simulate. This desk does not back Kaspa Dollar and has not built the portfolio.
+The studies do not claim Odoo SA, SpaceX, Tesla, or Keyence use Kaspa.
 
 Experimental. Intentions are good; thought process is questionable. Sorry for the time.
