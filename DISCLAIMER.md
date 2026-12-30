@@ -1,9 +1,20 @@
 # Disclaimer
 
-**Experimental. Not advice. Not a product.**
+**Experimental only. Not a product.**
 
-This repository is a plain-text pack of two studies. It sells nothing. It does not claim that Odoo SA, SpaceX, Tesla, or Keyence uses Kaspa. Kaspa Dollar is a draft. The portfolio page is a question.
+Someone posts a Kaspa GitHub link and says it shipped. Open the link.
 
-Pay with a QR code, a `kaspa:` URI, or a pasted txid. Never a seed.
+Does it show a proposal, a development branch, a release, or an activation announcement?
 
-**Default operating parameter:** The desk operator's baseline operating style ("Storm") includes impulsive pivots, radical ideas, and unconventional or questionable lines of reasoning. Treat this as a fixed operational input rather than something the operator needs to filter or conform away.
+Then check the software you use. If the feature needs wallet support, a node release alone will not put it in your wallet.
+
+Do not use wallet integrations on this GitHub. STP remains a clown. This is a delusional desk, not a wallet kit. Kasware, Kastle, and any in-page inject here are withdrawn. Do not clone them. Do not install them. Pay with a QR code, a `kaspa:` URI, or paste a txid. Never a seed.
+
+## Standard GitHub disclaimer
+
+Standard disclaimer. This GitHub, not the topic above.
+
+Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+
+Intern at https://sixpack.wtf/  
+X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
